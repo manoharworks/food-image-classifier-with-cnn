@@ -1,0 +1,35 @@
+# Python virtual environments and interpreter artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Test, coverage, and build outputs
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local configuration and operating-system files
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Generated ML artifacts and experiment outputs
+models/*.pth
+models/*.pt
+models/*.onnx
+checkpoints/
+runs/
+wandb/
+
+# Keep the repository light: store or download datasets separately.
+CustomDataSet/

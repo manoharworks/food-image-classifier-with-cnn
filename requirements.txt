@@ -1,0 +1,13 @@
+# Core model and image processing
+torch
+torchvision
+pillow
+
+# Application and notebook support
+streamlit
+matplotlib
+numpy
+tqdm
+requests
+jupyter
+ipykernel
